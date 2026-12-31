@@ -1,5 +1,5 @@
 const prefix='gangs-of-rome-'
-const cache=prefix+'513a1d87a608'
+const cache=prefix+'7e4378aad03b'
 const home=new URL('./',location.href)
 const shell=['./','manifest.webmanifest','icon.svg','favicon.ico','icon-192.png'].map(file=>new URL(file,home).href)
 async function install(){
