@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Gangs of Rome Gang Builder",
+  "short_name": "Gangs of Rome",
+  "description": "Roll fighters, pick gear and gang colours, save your gangs and print A4 cards.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#141312",
+  "theme_color": "#2a1916",
+  "categories": ["games", "utilities"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "screen-phone.jpg", "sizes": "824x1784", "type": "image/jpeg", "form_factor": "narrow", "label": "Edit a fighter on a phone"},
+    {"src": "screen-desktop.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Build a gang on a computer"}
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gangs-of-rome.joe-lloyd.com/sitemap.xml
